@@ -29,4 +29,4 @@ The purpose of this tool is to  simulate a basic SOC detection workflow by:
 ## Disclaimer
 
 This tool is intended for educational and demonstration purposes only and should not be
-used as a production security solution
+used as a production security solution!
